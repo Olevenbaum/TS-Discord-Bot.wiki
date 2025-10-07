@@ -22,7 +22,7 @@ Basic JavaScript (or better TypeScript) knowledge is required to work with the t
 
 #### Integrated Development Environment (IDE)
 
-An IDE is not necessary for programming, although it is recommended. While any text editor can be used, IDEs are particularly useful when working with unfamiliar projects. They allow you to easily access information about variables and functions by hovering over them, start your bot with just one click and debug and test your code. I used [Visual Studio Code](https://code.visualstudio.com) initially but later switched to [WebStorm](https://www.jetbrains.com/webstorm/) by JetBrains.
+An IDE is not necessary for programming, although it is recommended. While any text editor can be used, IDEs are particularly useful when working with unfamiliar projects. They allow you to easily access information about variables and functions by hovering over them, start your bot with just one click and debug and test your code. I used [Visual Studio Code](https://code.visualstudio.com) initially, but later switched to [WebStorm](https://www.jetbrains.com/webstorm/) by JetBrains.
 
 #### Node.js (including the Node Package Manager (npm))
 
