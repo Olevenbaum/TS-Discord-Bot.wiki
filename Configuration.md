@@ -1,16 +1,16 @@
 <style>
-    table th:first-of-type {
-        width: 20%;
-    }
-    table th:nth-of-type(2) {
-        width: 50%;
-    }
+table th:first-of-type {
+    width: 20%;
+}
+table th:nth-of-type(2) {
+    width: 50%;
+}
 </style>
 
 # configuration.json
 
 This template is designed to work by just making changes to the `configuration.json` file.
-This file is not included in the repository, because all the critical data as the bot token are stored there as well, which you do not want to publish. It has to be added manually in the folder [`configuration`](https://github.com/Olevenbaum/Discord-Bot-Template/tree/main/configuration). When creating this file, make sure to include all of the [required properties](#required-properties) down below.
+This file is not included in the repository, because all the critical data as the bot token are stored there as well, which you do not want to publish. It has to be added manually in the [`configuration` folder](https://github.com/Olevenbaum/Discord-Bot-Template/tree/main/configuration). When creating this file, make sure to include all of the [required properties](#required-properties) down below.
 
 For autocomplete and validating the `configuration.json` file a JSON schema has been set up. Please don't remove the `$schema` entry. The `configuration.json` file will warn you, if there are any unknown keys, wrong types or anything else. These warnings wont stop you from starting the application, but keep in mind, that errors might occur while executing.
 
@@ -86,6 +86,6 @@ This option allows you to decide whether other bots can use features of your bot
 |Default|false|
 
 The template allows you to receive notifications about specific events of your bot. Notifications are sent to the bots owner or the whole team if it is owned by a team on [Discord](https://discord.com).
-For more detailed information read the page on [notifications](https://github.com/Olevenbaum/Discord-Bot-Template/wiki/Notifications)
+For more detailed information read the page on [notifications](https://github.com/Olevenbaum/Discord-Bot-Template/wiki/notifications).
 
 ## Examples
