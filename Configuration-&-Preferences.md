@@ -1,13 +1,10 @@
-<style>
-table th:first-of-type {
-    width: 20%;
-}
-table th:nth-of-type(2) {
-    width: 50%;
-}
-</style>
+The template uses two different files for configuration and preferences: [`configuration.json`]() and [`paths.json`](). Both of them are stored in the [`configuration` directory]().
 
-# configuration.json
+If you're planning to use the template as is, you can just ignore the [`paths.json` file](), since the only purpose of this file is storing all paths to different directories. More on that can be found in [this paragraph](#`paths.json`).
+
+The [`configuration.json` file]() is much more interesting. This is where you need to provide your bot's data and change the behavior of your bot. Since your bot's data is critical and should never be published, the file is not included in the repository. You need to add it yourself. For more information, you can check out [this paragraph](#`configuration.json`)
+
+## `configuration.json`
 
 This template is designed to work by just making changes to the `configuration.json` file.
 This file is not included in the repository, because all the critical data as the bot token are stored there as well, which you do not want to publish. It has to be added manually in the [`configuration` folder](https://github.com/Olevenbaum/Discord-Bot-Template/tree/main/configuration). When creating this file, make sure to include all of the [required properties](#required-properties) down below.
@@ -17,9 +14,9 @@ For autocomplete and validating the `configuration.json` file a JSON schema has 
 **Note:**
 All properties are explained in the next two paragraphs only. If you want to see some examples of the properties or even a complete `configuration.json` file (without specific data filled in for bots), head down to the [example paragraph](#examples).
 
-## Required properties
+### Required properties
 
-### `applications`
+#### `applications`
 
 |||
 |:-|:-:|
