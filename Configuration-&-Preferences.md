@@ -1,9 +1,9 @@
 The template uses two different types of configuration:  
 there are preferences you can use to make your bot behave in ways you like and there are more fundamental settings, that should only be changed, if you want to change the structure of the template. Most of the interesting preferences are stored in [`configuration.json`](), the other settings are stored in [`paths.json`](). Both of them are stored in the [`configuration` directory](), but the location of the [`configuration.json` file]() can actually be changed in the [`paths.json` file](). There are a few other settings, you could change in the main file [`start.ts`](), but we advise to keep this file unchanged.
 
-If you're planning to use the template as is, you can just ignore the [`paths.json` file](), since the only purpose of this file is storing all paths to different directories. More on that can be found in [this paragraph](#paths.json).
+If you're planning to use the template as is, you can just ignore the [`paths.json` file](), since the only purpose of this file is storing all paths to different directories. More on that can be found in [this paragraph](#pathsjson).
 
-The [`configuration.json` file]() is much more interesting. This is where you need to provide your bot's data and change the behavior of your bot. Since your bot's data is critical and should never be published, the file is not included in the repository. You need to add it yourself. For more information, you can check out [this paragraph](#`configuration.json`)
+The [`configuration.json` file]() is much more interesting. This is where you need to provide your bot's data and change the behavior of your bot. Since your bot's data is critical and should never be published, the file is not included in the repository. You need to add it yourself. For more information, you can check out [this paragraph](#configurationjson)
 
 ## `configuration.json`
 
