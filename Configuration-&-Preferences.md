@@ -66,6 +66,7 @@ Read the page on [providing multiple bots]() for more detailed information.
 The template allows you to receive notifications about specific events of your bot. Notifications are sent to the bots owner or the whole team if it is owned by a team on [Discord](https://discord.com).
 For more detailed information read the page on [notifications]().
 
-### `paths.json`
+## `paths.json`
 
 As the name already gives away: in this file paths to all the different directories of things like application commands, message components, interaction types and much more are stored. There is no need to change those; you can just keep them and everything should work as intended.
+
