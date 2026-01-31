@@ -16,9 +16,9 @@ All properties will be explained in the next two paragraphs. If you want to see 
 
 ### Required properties
 
-#### `applications`
+#### `botData`
 
-In the `applications` property you want to provide at least one or even multiple sets of bot data. If there is only one bot you want to add, you can set this property to an object including the three properties listed down below. If you have multiple bots you want to manage with this template, use an array including an object with the properties listed down below for each of them.
+In the `botData` property you want to provide at least one or even multiple sets of bot data. If there is only one bot you want to add, you can set this property to an object including the three properties listed down below. If you have multiple bots you want to manage with this template, use an array including an object with the properties listed down below for each of them.
 
 Required properties of every bot object:
 - `applicationId`: your bots application ID
